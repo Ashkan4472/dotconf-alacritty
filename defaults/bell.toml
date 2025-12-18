@@ -1,0 +1,6 @@
+[bell]
+animation             = "EaseOutExpo"
+duration              = 0
+color                 = "#C0C5CE"
+#command               = { program = "notify-send", args = ["alacritty", "bell",] }
+

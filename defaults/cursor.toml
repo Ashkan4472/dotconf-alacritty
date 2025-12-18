@@ -1,0 +1,15 @@
+[cursor.style]
+shape                 = "Beam"
+blinking              = "Always"
+
+[cursor.vi_mode_style]
+shape                 = "Block"
+blinking              = "Off"
+
+[cursor]
+blink_interval        = 600
+blink_timeout         = 0
+#unfocused_hollow      = true
+#thickness             = 0.15
+
+

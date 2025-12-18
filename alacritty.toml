@@ -1,0 +1,29 @@
+import = [
+	# Default configs of the alacritty
+	"~/.config/alacritty/defaults/global.toml",
+	"~/.config/alacritty/defaults/bell.toml",
+	"~/.config/alacritty/defaults/cursor.toml",
+	"~/.config/alacritty/defaults/env.toml",
+	"~/.config/alacritty/defaults/font.toml",
+	"~/.config/alacritty/defaults/keyboard.toml",
+	"~/.config/alacritty/defaults/mouse.toml",
+	"~/.config/alacritty/defaults/scrolling.toml",
+	"~/.config/alacritty/defaults/selection.toml",
+	"~/.config/alacritty/defaults/shell.toml",
+	"~/.config/alacritty/defaults/window.toml",
+
+	# Theme config 
+	"~/.config/alacritty/themes/gruvbox_dark.toml",
+]
+
+
+
+
+[debug]
+#render_timer          = false
+#persistent_logging    = false
+#log_level             = "Warn"
+#renderer              = "None"
+#print_events          = false
+#highlight_damage      = false
+#prefer_egl            = fals
